@@ -1,15 +1,8 @@
-# 8Vim
+# What is 8Vim?
 
 The application was started essentially as a clone of 8pen, which for some reason they have stopped distributing. (I can no longer install it, even though I paid for it!)
 
-To exactly understand this keyboard, please watch the video "https://www.youtube.com/watch?v=99vsUF4NuLk"
-
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-     alt="Get it on F-Droid"
-     height="80">](https://f-droid.org/packages/inc.flide.vi8/)
-[<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
-     alt="Get it on Google Play"
-     height="80">](https://play.google.com/store/apps/details?id=inc.flide.vi8)
+To understand how this keyboard works, check the [[Usability Guide|Usability Guide]] or [watch the video](https://www.youtube.com/watch?v=99vsUF4NuLk) on 8pen (the forerunner of 8Vim)
 
 ### Handwriting Reinvented
 The 8vim draws inspiration from handwriting. By mimicking the way our hand moves when constrained to a square canvas, we are able to create a natural and fun writing experience, akin to doodling on a piece of paper.
