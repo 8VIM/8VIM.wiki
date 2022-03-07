@@ -1,1 +1,1 @@
-Welcome to the VI8 wiki!
+Welcome to the 8VIM wiki!
