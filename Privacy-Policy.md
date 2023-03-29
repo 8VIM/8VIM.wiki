@@ -1,0 +1,1 @@
+8vim does not collect any personal information from its users. We do not track your usage of the keyboard, and we do not collect any data that could be used to personally identify you. Your privacy is important to us, and we take all necessary measures to ensure that your personal information remains secure.
