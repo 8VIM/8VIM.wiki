@@ -18,7 +18,7 @@ We take reasonable measures to protect any data we may receive or store accident
 
 ## Changes to Privacy Policy
 
-We may update this Privacy Policy from time to time. If we make any material changes, we will notify you through the app or by email.
+We may update this Privacy Policy from time to time. If we make any material changes, we will notify you through the app.
 
 ## Contact Us
 
