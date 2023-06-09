@@ -47,13 +47,14 @@ Moving your finger from the left sector to the circle centre will paste your cli
 8VIM supports up to 6 layers.
 
 Every language has at least one layer, the default one.
-Some languages can have more than one layer to handle specific characters like accents.
+Some languages can have multiple layers to handle specific characters like accents.
 
 ### Activation
 
-Other layers can be activated like shown below:
+To switch to layer selection do: `bottom` -> `circle`.
 
-![layers](https://github.com/flide/8VIM/assets/25067710/c926f53c-b8e1-4129-bc88-980540147418)
+Then go back to `bottom` for the second layer. If you turn clockwise you change to the other layers.
+Once you are happy with the layer go back to `circle` and select the character as usual.
 
 ### Capitalization by a full rotation
 
