@@ -53,7 +53,7 @@ Some languages can have more than one layer to handle specific characters like a
 
 Other layers can be activated like shown below:
 
-![Layers](images/usability/layers.gif)
+![layers](https://github.com/flide/8VIM/assets/25067710/c926f53c-b8e1-4129-bc88-980540147418)
 
 ### Capitalization by a full rotation
 
