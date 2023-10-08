@@ -163,12 +163,3 @@ If the `action` is `null` the position is skipped and the next one will be rende
   The file must follow this format: `ISO code 2 of the language.yaml`.
   
   Example: `en.yaml`
-- Add the file name without extension in `8vim/src/main/res/values/strings.xml` under the `<string-array name="keyboard_layouts_id">`
-  
-  Example:
-
-  ```xml
-  <string-array name="keyboard_layouts_id">
-    <item>en</item>
-  </string-array>
-  ```
