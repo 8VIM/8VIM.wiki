@@ -153,6 +153,7 @@ If the `action` is `null` the position is skipped and the next one will be rende
 | `SWITCH_TO_SYMBOLS_KEYPAD`     |             |
 | `SWITCH_TO_SELECTION_KEYPAD`   |             |
 | `SWITCH_TO_EMOTICON_KEYBOARD`  |             |
+| `SWITCH_TO_CLIPPAD_KEYBOARD`   |             |
 | `HIDE_KEYBOARD`                |             |
 | `NO_OPERATION`                 |             |
 
