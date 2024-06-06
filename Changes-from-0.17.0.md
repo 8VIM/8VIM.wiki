@@ -37,3 +37,11 @@ https://github.com/8VIM/8VIM/assets/25067710/7f083fac-82b8-4674-ada1-de01ed93cc7
 | Circle -> Bottom | Move cursor down |
 | Circle -> Left | Move cursor left |
 | Circle -> right | Move cursor right |
+
+# Import/export/reset settings
+
+From this version, you can import/export/reset 8VIM settings.
+Backups do include your custom layout!
+
+https://github.com/8VIM/8VIM/assets/25067710/880868ee-7908-4559-a158-ea57615e0e57
+
